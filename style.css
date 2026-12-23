@@ -1,0 +1,21 @@
+@font-face{font-family:Onest;src:url(Onest-Medium.ttf);font-weight:500}
+@font-face{font-family:Onest;src:url(Onest-Bold.ttf);font-weight:700}
+@font-face{font-family:Onest;src:url(Onest-ExtraBold.ttf);font-weight:800}
+*{box-sizing:border-box}
+body{margin:0;background:#EBEFF4;color:#141B2D;font:500 17px/1.6 Onest,system-ui,sans-serif}
+header,main,footer{max-width:720px;margin:0 auto;padding:20px}
+.brand{display:inline-flex;align-items:center;gap:12px;font-weight:800;font-size:20px;color:inherit;text-decoration:none}
+.brand img{border-radius:10px}
+main{background:#fff;border-radius:26px;padding:32px 28px}
+h1{font-weight:800;font-size:clamp(28px,6vw,38px);line-height:1.2;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+h2{font-weight:700;font-size:21px;line-height:1.3;margin:32px 0 8px}
+p,ul,ol{margin:0 0 12px}
+ul,ol{padding-left:22px}
+li{margin-bottom:8px}
+b{font-weight:700}
+.lead{font-size:19px}
+.muted{color:#566076}
+a{color:#2742E0;overflow-wrap:anywhere}
+section{border-top:1px solid #D3DAE4;margin-top:32px}
+footer{display:flex;flex-wrap:wrap;gap:8px 24px;padding-bottom:40px;font-size:15px}
+@media(max-width:760px){main{margin:0 12px;padding:24px 20px}}
