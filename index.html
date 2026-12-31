@@ -4,20 +4,122 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EvAsistan: Evinizin dijital hafızası</title>
-<meta name="description" content="Evinizin dijital hafızası. Evinin, aracının ve eşyalarının bakımlarını, masraflarını ve belgelerini tek yerde tut.">
+<meta name="description" content="Evinin, aracının, eşyalarının ve evcil hayvanlarının bakımını, masraflarını ve belgelerini tek yerde tutan Android uygulaması.">
+<meta name="theme-color" content="#2742E0">
+<link rel="canonical" href="https://evasistan.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://evasistan.github.io/">
+<meta property="og:title" content="EvAsistan: Evinizin dijital hafızası">
+<meta property="og:description" content="Evinin, aracının, eşyalarının ve evcil hayvanlarının bakımını, masraflarını ve belgelerini tek yerde tutan Android uygulaması.">
+<meta property="og:image" content="https://evasistan.github.io/tanitim.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="Onest-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="ana.css">
 </head>
 <body>
-<header><a class="brand" href="./"><img src="icon.png" alt="" width="40" height="40">EvAsistan</a></header>
-<main>
-
+<div class="blue">
+<header class="wrap">
+<a class="brand" href="./"><img src="icon.png" alt="" width="40" height="40">EvAsistan</a>
+<nav aria-label="Sayfa bölümleri"><a href="#neler">Neler yapar</a><a href="#ucretsiz">Ücretsiz mi?</a><a href="#sorular">Sorular</a></nav>
+</header>
+<section class="wrap hero">
+<div class="say">
 <h1>Evinizin dijital hafızası</h1>
-<p class="lead">Evinin, aracının ve eşyalarının bakımı tek yerde. EvAsistan bakım zamanı gelince haber verir; servis kayıtlarını, masrafları, garantileri ve belgeleri senin için saklar.</p>
-<ul><li>Bakım, sigorta ve son ödeme günleri için hatırlatma</li><li>Fatura, fiş ve poliçeyi fotoğraftan okuyup forma yazma</li><li>Servis geçmişi, ustalar ve ödediğin tutarlar</li><li>Yakıt ve ev faturalarının ortalamaları</li></ul>
-<h2>İletişim</h2>
-<p>Soruların ve önerilerin için: <a href="mailto:evasistan.destek@gmail.com">evasistan.destek@gmail.com</a></p>
+<p>Kombinin bakımı ne zamandı? Buzdolabının garantisi sürüyor mu? Araca bu yıl ne kadar harcadın? Cevapların hepsi EvAsistan’da.</p>
+<p class="play">Yakında Google Play’de</p>
+</div>
+<div class="stage">
+<span class="tile t1"><i class="ic" aria-hidden="true">&#983772;</i></span><span class="tile t2"><i class="ic" aria-hidden="true">&#985003;</i></span><span class="tile t3"><i class="ic" aria-hidden="true">&#987026;</i></span>
+<span class="tile t4"><i class="ic" aria-hidden="true">&#984041;</i></span><span class="tile t5"><i class="ic" aria-hidden="true">&#983696;</i></span><span class="tile t6"><i class="ic" aria-hidden="true">&#984874;</i></span>
+<div class="phone"><img src="ekran-1.webp" width="640" height="1280" alt="Özet ekranı: su arıtma filtresinin değişimine 3 gün kaldığını, yıllık masrafı ve kayıtlı 9 varlığı gösteriyor."></div>
+</div>
+</section>
+</div>
+<main>
+<section class="groups" id="neler" aria-label="Takip edebileceklerin">
+<div class="ev"><i class="ic" aria-hidden="true">&#983772;</i><h2>Ev</h2><p>Faturalar, aidat, DASK, tadilat</p></div>
+<div class="arac"><i class="ic" aria-hidden="true">&#985003;</i><h2>Araç</h2><p>Yakıt, kilometre, muayene, sigorta</p></div>
+<div class="esya"><i class="ic" aria-hidden="true">&#984249;</i><h2>Eşya</h2><p>Kombiden telefona, garantiden tamire</p></div>
+<div class="hayvan"><i class="ic" aria-hidden="true">&#984041;</i><h2>Evcil hayvan</h2><p>Aşı, parazit, muayene, tedavi</p></div>
+</section>
+
+<section class="wrap split">
+<div class="say">
+<h2>Bakım günü gelmeden haberin olur</h2>
+<p>Aracını, kombini ya da klimanı ekle; EvAsistan hangi bakımların gerektiğini önersin. Günü yaklaşınca telefonun hatırlatır, yapıldı dediğinde sıradaki tarihi kendisi kurar.</p>
+<ul><li>Araçta tarihe ve kilometreye göre takip</li><li>Sigorta, muayene ve son ödeme günü hatırlatması</li><li>Kim yaptı, ne kadar tuttu, hangi parça değişti</li></ul>
+</div>
+<div class="phone"><img src="ekran-3.webp" width="640" height="1280" alt="Araç sayfası: yakıt ortalaması, tüketim ve trafik sigortasının bitişine kalan gün." loading="lazy"></div>
+</section>
+
+<section class="night"><div class="wrap split flip">
+<div class="say">
+<h2>Garantin ve sigortan ne zaman bitiyor, bir bakışta gör</h2>
+<p>Bütün garantilerin, poliçelerin ve muayenen tek çizelgede. Kırmızıya yaklaşan, süresi azalandır. Garanti bitmeden arızalı eşyanı ücretsiz onarıma gönderme fırsatını kaçırma.</p>
+</div>
+<div class="phone"><img src="ekran-8.webp" width="640" height="1280" alt="Garanti ve sigorta çizelgesi: buzdolabının garantisine 22, su arıtmanınkine 74 gün kalmış." loading="lazy"></div>
+</div></section>
+
+<section class="pair">
+<div class="pink"><h2>Faturanı okut, elle yazma</h2>
+<p>Faturanın ya da fişin fotoğrafını çek. Tutar, tarih ve son ödeme günü telefonunun içinde okunur, form senin için dolar.</p>
+<div class="phone"><img src="ekran-6.webp" width="640" height="1280" alt="Ev sayfası: ödenecek elektrik ve doğalgaz faturaları, kalan günler ve aylık ortalama." loading="lazy"></div></div>
+<div class="gold"><h2>Tamir mi, yenisi mi?</h2>
+<p>Bugüne kadar tamire giden parayı yenisinin fiyatıyla karşılaştır. Ustanın teklifini gir, onarımdan önce sonucu gör.</p>
+<div class="phone"><img src="ekran-5.webp" width="640" height="1280" alt="Bulaşık makinesinin tamir göstergesi: tamire giden para alış fiyatının yüzde 40’ı." loading="lazy"></div></div>
+<div class="sky"><h2>Yıl boyunca ne harcadığını bil</h2>
+<p>Ev, araç, eşya ve evcil hayvan masrafların ay ay önünde. Tutarları TL olarak ya da o günün kuruyla dolar olarak gör.</p>
+<div class="phone"><img src="ekran-4.webp" width="640" height="1280" alt="Masraflar ekranı: yıllık toplam 56.300 lira, gruplara ve aylara göre dağılım." loading="lazy"></div></div>
+<div class="green"><h2>Dostunun sağlığı da kayıtlı</h2>
+<p>Aşı, parazit ve muayene günlerini hatırla. Veterinere göndereceğin sağlık dosyasını tek dokunuşla hazırla.</p>
+<div class="phone"><img src="ekran-7.webp" width="640" height="1280" alt="Pamuk adlı kedinin sayfası: son aşı, toplam masraf ve kimlik bilgileri." loading="lazy"></div></div>
+</section>
+<p class="wrap note">Ekranlardaki kişi, kurum ve tutarlar örnektir.</p>
+
+<section class="wrap trust">
+<h2>Kayıtların sana ait</h2>
+<div>
+<p><b>Hesapsız kullanılır</b>Hesap açmazsan kayıtların bizim sunucumuza gönderilmez, telefonunda durur.</p>
+<p><b>Reklam ve takip yok</b>Bilgilerin satılmaz, reklam için kullanılmaz.</p>
+<p><b>İstediğin an silinir</b>Hesabını ve buluttaki verilerini uygulamanın içinden silebilirsin.</p>
+</div>
+<a href="gizlilik.html">Gizlilik politikasını oku</a>
+</section>
+
+<section class="wrap" id="ucretsiz">
+<h2>Temel kullanım ücretsiz</h2>
+<p class="lead">Hatırlatmalar, servis kayıtları, masraflar, fatura okuma ve yedek dosyası herkese açık. Daha kalabalık evler için premium üyelik, uygulama yayınlandıktan sonra satışa açılacak.</p>
+<table>
+<thead><tr><th scope="col"><span class="hide">Özellik</span></th><th scope="col">Ücretsiz</th><th scope="col">Premium</th></tr></thead>
+<tbody>
+<tr><th scope="row">Ev</th><td>1</td><td>5</td></tr>
+<tr><th scope="row">Araç</th><td>1</td><td>5</td></tr>
+<tr><th scope="row">Eşya</th><td>10</td><td>100</td></tr>
+<tr><th scope="row">Evcil hayvan</th><td>1</td><td>5</td></tr>
+<tr><th scope="row">Bulut yedekleme</th><td>Yok</td><td>Var</td></tr>
+<tr><th scope="row">Aileyle paylaşım (5 kişiye kadar)</th><td>Yok</td><td>Var</td></tr>
+<tr><th scope="row">Ayrıntılı raporlar</th><td>Yok</td><td>Var</td></tr>
+<tr><th scope="row">QR etiketi</th><td>Yok</td><td>Var</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="wrap" id="sorular">
+<h2>Sık sorulanlar</h2>
+<dl><div><dt>Hesap açmam gerekiyor mu?</dt><dd>Hayır. Uygulamayı indirip hemen kullanabilirsin. Hesap yalnızca bulut yedekleme ve paylaşım için gerekir.</dd></div><div><dt>Telefonumu değiştirirsem kayıtlarım ne olur?</dt><dd>Ücretsiz planda bir yedek dosyası alıp yeni telefonuna yüklersin. Premium’da kayıtların ve belgelerin bulutta da durur.</dd></div><div><dt>Belgelerim nerede okunuyor?</dt><dd>Telefonunun içinde. Okuma için belgen başka bir yere gönderilmez; bulunan bilgileri kaydetmeden önce sen denetlersin.</dd></div><div><dt>iPhone’da var mı?</dt><dd>Şimdilik yalnızca Android telefonlar için hazırlanıyor.</dd></div></dl>
+</section>
 </main>
-<footer><a href="./">Ana sayfa</a><a href="gizlilik.html">Gizlilik politikası</a><a href="kullanim-sartlari.html">Kullanım Şartları</a><a href="hesap-silme.html">Hesap silme</a></footer>
+<div class="blue end">
+<section class="wrap">
+<h2>Evinin hafızası cebinde dursun</h2>
+<p class="play">Yakında Google Play’de</p>
+<p>Sorun ya da önerin mi var? <a href="mailto:evasistan.destek@gmail.com">evasistan.destek@gmail.com</a></p>
+</section>
+<footer class="wrap"><a href="gizlilik.html">Gizlilik politikası</a><a href="kullanim-sartlari.html">Kullanım Şartları</a><a href="hesap-silme.html">Hesap silme</a><span>Google Play, Google LLC’nin ticari markasıdır.</span></footer>
+</div>
 </body>
 </html>
